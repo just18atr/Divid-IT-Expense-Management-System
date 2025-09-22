@@ -60,5 +60,3 @@ This project implements a **C++ based Expense Management System** designed to si
 
 ---
 
-
-Would you like me to also add a **sample usage section** (like example input/output of adding users and splitting expenses) so recruiters/professors can see it working at a glance?
